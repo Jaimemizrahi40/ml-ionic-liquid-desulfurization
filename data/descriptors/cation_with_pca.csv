@@ -1,0 +1,21 @@
+cation,smiles_representative,MolWt,TPSA,MolMR,NumAromaticRings,NumHDonors,NumRotatableBonds,HeavyAtomCount,is_metal_complex_cation,source_note,confidence,PC1,PC2,PC3
+Amidinium,CN=C[NH2+]C,73.119,28.97,22.2654,0,1,1,5,0,"generic class, no chain specified; simplest N,N'-dialkylformamidinium used",low,-2.760790574385339,1.4119381846415973,-0.9180356525416971
+Guanidinium,CN=C([NH2+]C)NC,102.161,41.0,30.26809999999999,0,2,0,7,0,guanidinium charge is delocalized over 3 N (Y-aromaticity),medium,-2.6447898001652614,3.340362105815207,-0.1280538665137725
+Pyridinium,C[n+]1ccccc1,94.137,3.88,27.617999999999988,1,0,0,7,0,1-methylpyridinium; pyridinium has lower H-bond acidity (alpha) than imidazolium; Venkatraman & Lethesh 2019,medium,-1.1846896585687254,-1.351597109233413,-0.16213835994624354
+Benzyl-Imidazolium,C[n+]1ccn(Cc2ccccc2)c1,173.239,8.809999999999999,51.15200000000004,2,0,2,13,0,1-benzyl-3-methylimidazolium,medium,1.7125124451006564,-0.8240348836388249,1.7778292962660704
+Benzyl-Pyrrolidinium,c1ccc(C[N+]2(C)CCCC2)cc1,176.283,0.0,55.29840000000004,1,0,2,13,0,1-benzyl-1-methylpyrrolidinium,medium,1.82082132278156,-0.564331852143706,-0.00030010098166642906
+Carboxymethyl-Pyridinium,OC(=O)C[n+]1ccccc1,138.146,41.18,34.272800000000004,1,1,2,10,0,1-(carboxymethyl)pyridinium betaine-type,low,-0.798683648958167,1.9790282147723528,1.246577239380808
+Carboxyethyl-Pyridinium,OC(=O)CC[n+]1ccccc1,152.173,41.18,38.889800000000015,1,1,3,11,0,1-(2-carboxyethyl)pyridinium,low,-0.20685236366649398,2.1911410546407124,1.2491461007470317
+Imidazolium,C[n+]1ccn(C)c1,97.141,8.809999999999999,26.588999999999988,1,0,0,7,0,"1,3-dimethylimidazolium; imidazolium has HIGHEST alpha (H-bond acidity) of common cation families; Venkatraman & Lethesh 2019",high,-1.2707878328369457,-1.1382598476706183,-0.012080431219767894
+Hexylpyridinium,CCCCCC[n+]1ccccc1,164.27200000000002,3.88,50.779000000000046,1,0,5,12,0,1-hexylpyridinium,high,1.7768386581080844,-0.29037177507796724,-0.14947696015674822
+Octylpyridinium,CCCCCCCC[n+]1ccccc1,192.32600000000005,3.88,60.013000000000055,1,0,7,14,0,1-octylpyridinium,high,2.96050122869143,0.1338539046587518,-0.1443392374243013
+3-Methylpyridinium,Cc1ccc[nH+]c1,94.137,14.14,27.734699999999997,1,0,0,7,0,3-methylpyridinium (protonated ring N),medium,-1.360187165156411,-0.9109735258615619,0.1344775343404928
+Hexyl-Methylimidazolium,CCCCCC[n+]1ccn(C)c1,167.27599999999998,8.809999999999999,49.75000000000004,1,0,5,12,0,1-hexyl-3-methylimidazolium,high,1.6907404838398634,-0.07703451351517265,0.0005809685697273721
+Pyrrolidinium,C[N+]1(C)CCCC1,100.185,0.0,31.076399999999985,0,0,0,7,0,"1,1-dimethylpyrrolidinium",medium,-1.1518366582548596,-0.8755904086563686,-1.791030503483202
+Phosphonium,CCCC[P+](CCCC)(CCCC)CCCC,259.438,0.0,86.02000000000008,0,0,12,17,0,tetrabutylphosphonium; phosphonium has LOWER alpha than ammonium/imidazolium; Venkatraman & Lethesh 2019,medium,5.5386050470705035,1.5474926645269869,-1.8863389616887354
+Thiazolium,C[n+]1ccsc1,100.166,3.88,25.494999999999997,1,0,0,6,0,3-methylthiazolium,low,-1.3366613328336296,-1.3903240598269304,-0.2033457712957977
+N-methylpyrrolidone·SnCl2,CN1CCCC1=O,99.133,20.31,26.870999999999988,0,0,0,7,1,"N-methylpyrrolidone coordinated to SnCl2 - not a classic organic cation, coordination complex",low,-1.6489351748029186,-0.04582588144937826,-1.194915989833352
+Allyl-Imidazolium,C[n+]1ccn(CC=C)c1,123.179,8.809999999999999,35.80499999999999,1,0,2,9,0,1-allyl-3-methylimidazolium,medium,-0.10922532413589858,-0.7216090463754831,-0.010201593907361146
+Allyl-Benzimidazolium,C=CCn1c[nH+]c2ccccc21,159.212,19.07,48.69070000000002,2,0,2,12,0,1-allylbenzimidazolium,medium,1.156571250619862,-0.49989660964098465,2.001481111564418
+Imidazolium-Fe,C[n+]1ccn(C)c1,97.141,8.809999999999999,26.588999999999988,1,0,0,7,1,"imidazolium ligated/paired with Fe - organic fragment same as Imidazolium, metal complex flag set",low,-1.2707878328369457,-1.1382598476706183,-0.012080431219767894
+"3,4-Methylpyridinium-Zn",Cc1cc[nH+]cc1C,108.164,14.14,32.47169999999999,1,0,0,8,1,"3,4-dimethylpyridinium coordinated with Zn - organic fragment approx, metal complex flag set",low,-0.9123630696103623,-0.7757067682945811,0.20224560934386554

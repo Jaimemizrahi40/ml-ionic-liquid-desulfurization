@@ -1,0 +1,17 @@
+anion,smiles,MolWt,MolMR,TPSA,NumF,HeavyAtomCount,beta_rank_literature,is_metal_complex_anion,source_note,confidence,PC1,PC2
+Im⁻,[N-](S(=O)=O)S(=O)=O,144.153,23.9886,82.38,0,7,2,0,"generic sulfonylimide; exact substituents unspecified, treated as unfluorinated analogue of NTf2-",low,0.7203177113090267,-0.6685849092727613
+BF₄⁻,[B-](F)(F)(F)F,86.80400000000002,10.186000000000002,0.0,4,5,1,0,"weakly coordinating, low beta; Venkatraman & Lethesh 2019",high,-0.9884050707885991,2.48454216754468
+NTf₂⁻,[N-](S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F,280.147,33.3086,82.38,6,15,1,0,"weakly coordinating, low beta, most delocalized common IL anion",high,3.9552058943343233,1.9811690254765006
+SCN⁻,[S-]C#N,58.085,12.978,23.79,0,3,2,0,"moderate beta, linear, polarizable",high,-1.6383455204481767,0.09391654312514666
+OAc⁻,CC(=O)[O-],59.044,10.681,40.13,0,4,3,0,"strong H-bond base, high beta - carboxylate",high,-1.5702016978437106,-0.8288464157147718
+N(CN)₂⁻,[N-](C#N)C#N,66.043,14.585,61.68,0,5,1,0,"dicyanamide, weakly coordinating, delocalized",medium,-0.5818490134800756,0.42987397659702253
+PF₆⁻,F[P-](F)(F)(F)(F)F,144.96200000000002,13.568000000000003,0.0,6,7,1,0,"weakly coordinating, low beta, symmetric octahedral",high,0.04829396651536504,3.1162610761324014
+HSO₄⁻,OS(=O)(=O)[O-],97.07099999999998,12.326,77.42999999999999,0,5,2,0,moderate beta,medium,-0.4089605471827409,-0.4598152934099327
+OctylSO₄⁻,CCCCCCCCOS(=O)(=O)[O-],209.287,49.02520000000004,66.43,0,13,2,0,"moderate beta core, chain drives hydrophobicity",medium,2.7565094170934694,-0.8576867302671667
+EtSO₄⁻,CCOS(=O)(=O)[O-],125.125,21.323199999999996,66.43,0,7,2,0,"moderate beta core, alkylsulfate",medium,0.2750673810405753,-0.4655122651714337
+MeSO₄⁻,COS(=O)(=O)[O-],111.09799999999998,16.7062,66.43,0,6,2,0,"moderate beta core, alkylsulfate",medium,-0.13850629163490683,-0.40014985432214506
+DMP⁻ (dimethylphosphate),COP(=O)([O-])OC,125.03999999999998,21.62449999999999,58.59,0,7,3,0,"phosphonate-type, high beta",medium,-0.007893700734978104,-1.1619573425373568
+DEP⁻ (diethylphosphate),CCOP(=O)([O-])OCC,153.09399999999997,30.858499999999985,58.59,0,9,3,0,"phosphonate-type, high beta",medium,0.8192536446159857,-1.2926821642359343
+Dibutylphosphate,CCCCOP(=O)([O-])OCCCC,209.20199999999997,49.32650000000004,58.59,0,13,3,0,"phosphonate-type, high beta",medium,2.473548335317916,-1.55413180763309
+Cl⁻,[Cl-],35.453,0.0,0.0,0,1,3,0,"small, strongly coordinating, high beta",high,-3.0399555634981623,-0.22641251801936726
+Br⁻,[Br-],79.904,0.0,0.0,0,1,3,0,"small, strongly coordinating, high beta",high,-2.6740789446153115,-0.18998348829179182

@@ -1,0 +1,22 @@
+anion,smiles,MolWt,MolMR,TPSA,NumF,HeavyAtomCount,beta_rank_literature,is_metal_complex_anion,source_note,confidence
+Im⁻,[N-](S(=O)=O)S(=O)=O,144.153,23.988599999999998,82.38,0,7,2,0,"generic sulfonylimide; exact substituents unspecified, treated as unfluorinated analogue of NTf2-",low
+BF₄⁻,[B-](F)(F)(F)F,86.80400000000002,10.186000000000002,0.0,4,5,1,0,"weakly coordinating, low beta; Venkatraman & Lethesh 2019",high
+NTf₂⁻,[N-](S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F,280.147,33.3086,82.38,6,15,1,0,"weakly coordinating, low beta, most delocalized common IL anion",high
+SCN⁻,[S-]C#N,58.085,12.978,23.79,0,3,2,0,"moderate beta, linear, polarizable",high
+OAc⁻,CC(=O)[O-],59.044000000000004,10.681000000000001,40.129999999999995,0,4,3,0,"strong H-bond base, high beta - carboxylate",high
+FeCl₄⁻,[Fe-](Cl)(Cl)(Cl)Cl,197.657,23.412,0.0,0,5,0,1,"chlorometallate, Lewis acidic, not on KT beta scale",low
+N(CN)₂⁻,[N-](C#N)C#N,66.043,14.584999999999999,61.68,0,5,1,0,"dicyanamide, weakly coordinating, delocalized",medium
+PF₆⁻,F[P-](F)(F)(F)(F)F,144.96200000000002,13.568000000000003,0.0,6,7,1,0,"weakly coordinating, low beta, symmetric octahedral",high
+HSO₄⁻,OS(=O)(=O)[O-],97.07099999999998,12.326,77.42999999999999,0,5,2,0,moderate beta,medium
+OctylSO₄⁻,CCCCCCCCOS(=O)(=O)[O-],209.287,49.02520000000004,66.43,0,13,2,0,"moderate beta core, chain drives hydrophobicity",medium
+EtSO₄⁻,CCOS(=O)(=O)[O-],125.12499999999999,21.323199999999993,66.43,0,7,2,0,"moderate beta core, alkylsulfate",medium
+MeSO₄⁻,COS(=O)(=O)[O-],111.09799999999998,16.7062,66.43,0,6,2,0,"moderate beta core, alkylsulfate",medium
+AlCl₄⁻,[Al-](Cl)(Cl)(Cl)Cl,168.794,29.166000000000004,0.0,0,5,0,1,"chlorometallate, Lewis acidic, not on KT beta scale",low
+DMP⁻ (dimethylphosphate),COP(=O)([O-])OC,125.03999999999998,21.62449999999999,58.59,0,7,3,0,"phosphonate-type, high beta",medium
+DEP⁻ (diethylphosphate),CCOP(=O)([O-])OCC,153.09399999999997,30.858499999999985,58.59,0,9,3,0,"phosphonate-type, high beta",medium
+Dibutylphosphate,CCCCOP(=O)([O-])OCCCC,209.20199999999994,49.32650000000004,58.59,0,13,3,0,"phosphonate-type, high beta",medium
+SnCl₂ complex,Cl[Sn]Cl,189.617,17.46,0.0,0,3,0,1,"tin-chloride coordination complex, not on KT beta scale",low
+Cl⁻,[Cl-],35.453,0.0,0.0,0,1,3,0,"small, strongly coordinating, high beta",high
+FeCl₃/Cl⁻,[Fe](Cl)(Cl)Cl.[Cl-],197.657,17.558999999999997,0.0,0,5,0,1,"iron trichloride / chloride mixed system, not on KT beta scale",low
+Br⁻,[Br-],79.904,0.0,0.0,0,1,3,0,"small, strongly coordinating, high beta",high
+Cl⁻/ZnCl₂,Cl[Zn]Cl.[Cl-],171.749,11.706,0.0,0,4,0,1,"zinc-chloride complex system, not on KT beta scale",low
